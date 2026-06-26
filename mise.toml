@@ -1,2 +1,12 @@
 [tools]
 python = "3.14"
+
+[tasks.run]
+description = "run tsynther"
+shell = "pwsh -nop -c"
+run = '''
+./venv/Scripts/Activate.ps1
+python ./src
+./output.ogg
+'''
+
